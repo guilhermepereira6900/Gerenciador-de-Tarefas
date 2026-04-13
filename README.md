@@ -33,4 +33,4 @@ Para rodar este projeto, você só precisa ter o **Python** instalado no seu com
 
 1. **Clone este repositório:**
    ```bash
-   git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+   git clone [https://github.com/guilhermepereira6900/Gerenciador-de-Tarefas](https://github.com/guilhermepereira6900/Gerenciador-de-Tarefas)
